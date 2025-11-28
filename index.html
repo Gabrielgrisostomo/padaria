@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Padaria Pão & Prosa</title>
+    <style>
+      /* Reset básico */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+      }
+
+      header {
+        background: #d4a373;
+        color: #fff;
+        padding: 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 1rem;
+      }
+
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: url("https://images.unsplash.com/photo-1608198093002-0c7f9f3f1a8c")
+          center/cover no-repeat;
+        height: 70vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        font-size: 2rem;
+        text-align: center;
+        padding: 1rem;
+      }
+
+      /* Produtos */
+      .produtos {
+        padding: 2rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .produto {
+        background: #f8f5f2;
+        border-radius: 8px;
+        padding: 1rem;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      .produto img {
+        max-width: 100%;
+        border-radius: 8px;
+      }
+
+      /* Sobre nós */
+      .sobre {
+        background: #fff3e0;
+        padding: 2rem;
+        text-align: center;
+      }
+
+      /* Formulário */
+      .contato {
+        padding: 2rem;
+        background: #f8f5f2;
+      }
+
+      form {
+        max-width: 500px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      input,
+      textarea,
+      button {
+        padding: 0.8rem;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1rem;
+      }
+
+      button {
+        background: #d4a373;
+        color: #fff;
+        border: none;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      button:hover {
+        background: #b5835a;
+      }
+
+      /* Footer */
+      footer {
+        background: #333;
+        color: #fff;
+        text-align: center;
+        padding: 1rem;
+      }
+
+      /* Botão voltar ao topo */
+      #topBtn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #d4a373;
+        color: #fff;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 50%;
+        cursor: pointer;
+        display: none;
+        font-size: 1.2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Pão & Prosa</h1>
+      <nav>
+        <ul>
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <h2>Pães quentinhos e frescos todos os dias!</h2>
+    </section>
+
+    <!-- Produtos -->
+    <section class="produtos" id="produtos">
+      <div class="produto">
+        <img
+          src="https://images.unsplash.com/photo-1608198093002-0c7f9f3f1a8c"
+          alt="Pão artesanal"
+        />
+        <h3>Pão artesanal</h3>
+        <p>Crocante por fora, macio por dentro.</p>
+      </div>
+      <div class="produto">
+        <img
+          src="https://images.unsplash.com/photo-1608198093002-0c7f9f3f1a8c"
+          alt="Bolo caseiro"
+        />
+        <h3>Bolo caseiro</h3>
+        <p>Feito com carinho e ingredientes frescos.</p>
+      </div>
+      <div class="produto">
+        <img
+          src="https://images.unsplash.com/photo-1608198093002-0c7f9f3f1a8c"
+          alt="Café especial"
+        />
+        <h3>Café especial</h3>
+        <p>Perfeito para acompanhar nossos pães e bolos.</p>
+      </div>
+    </section>
+
+    <!-- Sobre nós -->
+    <section class="sobre" id="sobre">
+      <h2>Sobre nós</h2>
+      <p>
+        Seu Joaquim é um padeiro tradicional que há mais de 20 anos prepara
+        delícias na Padaria Pão & Prosa. Localizada em um bairro acolhedor,
+        nossa missão é trazer sabor e aconchego para cada cliente.
+      </p>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+      <h2>Entre em contato</h2>
+      <form id="contactForm">
+        <input
+          type="text"
+          id="nome"
+          name="nome"
+          placeholder="Seu nome"
+          required
+        />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Seu e-mail"
+          required
+        />
+        <textarea
+          id="mensagem"
+          name="mensagem"
+          rows="5"
+          placeholder="Sua mensagem"
+          required
+        ></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>📍 Rua das Flores, Bairro Aconchego | 📞 (75) 99999-9999</p>
+      <p>Siga-nos: Instagram | Facebook</p>
+    </footer>
+
+    <!-- Botão voltar ao topo -->
+    <button id="topBtn">↑</button>
+
+    <script>
+      // Validação simples do formulário
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const nome = document.getElementById("nome").value.trim();
+          const email = document.getElementById("email").value.trim();
+          const mensagem = document.getElementById("mensagem").value.trim();
+
+          if (nome === "" || email === "" || mensagem === "") {
+            alert("Por favor, preencha todos os campos.");
+            return;
+          }
+
+          if (!email.includes("@")) {
+            alert("Por favor, insira um e-mail válido.");
+            return;
+          }
+
+          alert("Mensagem enviada com sucesso!");
+          this.reset();
+        });
+
+      // Botão voltar ao topo
+      const topBtn = document.getElementById("topBtn");
+      window.onscroll = function () {
+        if (
+          document.body.scrollTop > 200 ||
+          document.documentElement.scrollTop > 200
+        ) {
+          topBtn.style.display = "block";
+        } else {
+          topBtn.style.display = "none";
+        }
+      };
+
+      topBtn.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+  </body>
+</html>
